@@ -48,6 +48,8 @@ ___
 
 ## Unreleased
 
+## 1.102.0 [2026-12-19]
+
 - Revised versioning scheme.
 
 ## 1.0.0 [2026-03-29]
