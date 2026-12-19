@@ -16,16 +16,17 @@
 
 package dev.terminalmc.golemskillcreepers;
 
-import dev.terminalmc.golemskillcreepers.util.ModLogger;
+import dev.terminalmc.golemskillcreepers.util.Logging;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.gamerules.GameRule;
+import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class GolemsKillCreepers {
 
     public static final String MOD_ID = "golemskillcreepers";
     public static final String MOD_NAME = "GolemsKillCreepers";
-    public static final ModLogger LOG = new ModLogger(MOD_NAME);
+    public static final Logger LOG = Logging.getLogger(MOD_ID);
 
     public static GameRule<@NotNull Boolean> DO_IRON_GOLEMS_ATTACK_CREEPERS;
     public static GameRule<@NotNull Boolean> DO_IRON_GOLEMS_INSTAKILL_CREEPERS;
